@@ -136,5 +136,12 @@
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },
+  "resolutions": {
+    "@babel/generator": "7.29.17",
+    "@babel/parser": "7.29.17",
+    "@babel/template": "7.29.17",
+    "@babel/traverse": "7.29.17",
+    "@babel/types": "7.29.17"
+  },
   "heroku-run-build-script": true
 }
