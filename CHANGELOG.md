@@ -1,5 +1,11 @@
 # Changelog
 
+## 30.2.12
+
+### Bug Fixes
+
+- (deps) - Bump library dependencies within current ranges (#767)
+
 ## 30.2.11
 
 ### Bug Fixes
