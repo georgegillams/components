@@ -1,5 +1,11 @@
 # Changelog
 
+## 30.2.11
+
+### Bug Fixes
+
+- Fix CI (#773)
+
 ## 30.2.10
 
 ### Bug Fixes
