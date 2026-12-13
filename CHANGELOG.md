@@ -1,5 +1,11 @@
 # Changelog
 
+## 30.2.10
+
+### Bug Fixes
+
+- (deps) - Bump @types packages within current ranges (#766)
+
 ## 30.2.9
 
 ### Bug Fixes
