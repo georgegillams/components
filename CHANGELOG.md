@@ -1,5 +1,11 @@
 # Changelog
 
+## 30.2.15
+
+### Bug Fixes
+
+- (deps) - Bump React 18.3 and Jest 29.7 (#769)
+
 ## 30.2.14
 
 ### Bug Fixes
