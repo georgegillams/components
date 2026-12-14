@@ -1,5 +1,11 @@
 # Changelog
 
+## 30.2.16
+
+### Bug Fixes
+
+- (deps) - Bump webpack, Storybook 6.5, Stylelint, and BackstopJS (#770)
+
 ## 30.2.15
 
 ### Bug Fixes
