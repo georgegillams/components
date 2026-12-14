@@ -1,5 +1,11 @@
 # Changelog
 
+## 30.2.14
+
+### Bug Fixes
+
+- (deps) - Bump Babel packages to 7.29 (#768)
+
 ## 30.2.13
 
 ### Bug Fixes
