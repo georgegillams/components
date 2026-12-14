@@ -156,6 +156,7 @@ jobs:
     needs: [install, test]
     permissions:
       contents: read
+      id-token: write # Required for npm trusted publishing (OIDC)
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
 
     steps:
@@ -196,9 +197,12 @@ jobs:
           cd components
           PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true yarn install --frozen-lockfile
 
+      # Publishes via npm trusted publishing (OIDC) — no NPM_TOKEN.
+      # Configure on npmjs.com → @george-gillams/components → Settings → Trusted Publisher:
+      #   Organization or user: georgegillams
+      #   Repository: components
+      #   Workflow filename: ci.yml
       - name: release
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: |
           cd components
           yarn release
