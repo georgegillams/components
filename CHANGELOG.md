@@ -1,5 +1,11 @@
 # Changelog
 
+## 30.2.13
+
+### Bug Fixes
+
+- CI (#774)
+
 ## 30.2.12
 
 ### Bug Fixes
