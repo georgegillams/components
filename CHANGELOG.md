@@ -1,5 +1,11 @@
 # Changelog
 
+## 30.2.17
+
+### Bug Fixes
+
+- (deps) - Bump ESLint 8 and Prettier 2 (#771)
+
 ## 30.2.16
 
 ### Bug Fixes
